@@ -1,0 +1,27 @@
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+}
+.box1{
+    width:50vw;
+    height:45vh;
+    margin:10% 25% 0% 25%;
+}
+img{
+    height:45vh;
+    width:50vw;
+}
+button{
+    background-image: linear-gradient(to right, green , yellow);
+    width:50vw;
+    margin:0% 25% 10%;
+    height:10vh;
+    color:white;
+    font-size: larger;
+    font-weight: bolder;
+}
+button:hover{
+    background-image: linear-gradient(to right,green,rgb(243, 252, 243));
+    color:red;
+}
